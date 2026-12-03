@@ -1,0 +1,37 @@
+from abc import ABC
+from abc import abstractmethod
+
+class EscapePuzzle():
+    def __init__(self, puzzle_name, answer):
+        self.puzzle_name = puzzle_name
+        self.__answer = answer 
+        self.__solved = False
+        self.__attempts = 0 
+
+    def get_status():
+        return self.__solved
+    
+    def get_attempts():
+        return self.__attempts
+    
+    def is_correct(user_answer): 
+        if user_answer == self.__answer:
+            return True
+        else:
+            return False
+
+    def mark_solved():
+        self.__solved = True
+
+    def record_attempt():
+        if self.attempts < 3:
+            self.attempts +=  1
+        else:
+            pass
+        
+    def is_locked_out():
+        if self.__solved == False and \
+        self.__attempts == 3:
+            return True
+        else:
+            return False
