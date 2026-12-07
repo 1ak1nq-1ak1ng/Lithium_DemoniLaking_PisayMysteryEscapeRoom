@@ -1,7 +1,7 @@
 from abc import ABC
 from abc import abstractmethod
 
-class EscapePuzzle():
+class EscapePuzzle(ABC):
     def __init__(self, puzzle_name, answer):
         self.puzzle_name = puzzle_name
         self.__answer = answer 
@@ -35,3 +35,11 @@ class EscapePuzzle():
             return True
         else:
             return False
+
+    @abstractmethod
+    def display_puzzle():
+        pass
+
+    @abstractmethod
+    def check_answer(user_answer):
+        pass
