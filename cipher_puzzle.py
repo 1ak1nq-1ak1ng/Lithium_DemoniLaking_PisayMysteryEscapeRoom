@@ -16,10 +16,10 @@ class CipherPuzzle(EscapePuzzle):
             user_answer = user_answer.replace(" ", "").upper()
             if user_answer == self.__answer:
                 self.__solved = True
-                return True
+                self.mark_solved()
             else:
                 self.__attempts += 1
-                return False
+
         else:
             print("Puzzle already solved. No further attempts allowed.") 
         
