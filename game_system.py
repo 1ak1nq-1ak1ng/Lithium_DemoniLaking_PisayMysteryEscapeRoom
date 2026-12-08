@@ -1,4 +1,5 @@
 #game_system
+#step 8
 from cipher_puzzle import CipherPuzzle 
 from logic_puzzle import LogicPuzzle
 from code_vault import CodeVault 
@@ -11,6 +12,7 @@ escape_puzzles =[cipher_terminal, logic_console, final_vault]
 
 check = puzzle.check_answer(user_answer)
 
+#step 9
 def run_puzzle(puzzle): #call functions that all 3 puzzles have
     puzzle.display_puzzle()
     user_answer = input("Enter an answer.")
@@ -50,9 +52,10 @@ def view_progress():
             print(i,puzzle)
 
 def view_attempts():
-    print(f"===== INCORRECT ATTEMPTS =====\nCipher Terminal :{CipherPuzzle.self__attempts} \nLogic Console: {LogicPuzzle.self__attempts} \nFinal Security Lock: {CodeVault.self__attempts}\n\n----------------------------\nTotal Incorrect Attempts: {CipherPuzzle.self__attempts + LogicPuzzle.self__attempts + CodeVault.self__attempts}")
+    for puzzle in escape_puzzles:
+        print(f"===== INCORRECT ATTEMPTS =====\nCipher Terminal :{CipherPuzzle.self__attempts} \nLogic Console: {LogicPuzzle.self__attempts} \nFinal Security Lock: {CodeVault.self__attempts}\n\n----------------------------\nTotal Incorrect Attempts: {CipherPuzzle.self__attempts + LogicPuzzle.self__attempts + CodeVault.self__attempts}")
 
-    #loop
+    
 def solve_current_puzzle():
     current_puzzle = get_current_puzzle()
 
