@@ -1,3 +1,5 @@
+from escape_puzzle import EscapePuzzle
+
 class CipherPuzzle(EscapePuzzle):
     def __init__(self, puzzle_name, answer, attempts):
         super().__init__(puzzle_name, answer, attempts)
