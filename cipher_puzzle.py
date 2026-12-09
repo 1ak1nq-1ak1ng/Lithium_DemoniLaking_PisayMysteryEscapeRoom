@@ -1,26 +1,24 @@
 from escape_puzzle import EscapePuzzle
 
 class CipherPuzzle(EscapePuzzle):
-    def __init__(self, puzzle_name, answer, attempts):
-        super().__init__(puzzle_name, answer, attempts)
-        self.puzzle_name = "Cipher Terminal"
-        self.answer = "PISAY"
+    def __init__(self, puzzle_name, answer):
+        super().__init__(puzzle_name, answer)
 
     def display_puzzle(self):
         print("===== CIPHER TERMINAL =====")
         print("Decode the encrypted message:")
         print("QJTBZ")
         print("Hint: Move each letter one position")
-        print("backward in the alphabet.")
+        print("backward in the alphabet.\n")
 
-    def check_answer(user_answer):
+    def check_answer(self, user_answer):
+        attempt = self.get_attempts()
         if self.get_status() == False:
             user_answer = user_answer.replace(" ", "").upper()
-            if user_answer == self.__answer:
-                self.__solved = True
+            if user_answer is self.is_correct(user_answer):
                 self.mark_solved()
             else:
-                self.__attempts += 1
+                attempt += 1
 
         else:
             print("Puzzle already solved. No further attempts allowed.") 

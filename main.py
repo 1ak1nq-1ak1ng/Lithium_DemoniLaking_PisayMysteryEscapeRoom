@@ -19,6 +19,5 @@ def main():
                 view_attempts()
             else:
                 print("Invalid Choice.")
-
-
+                
 main()

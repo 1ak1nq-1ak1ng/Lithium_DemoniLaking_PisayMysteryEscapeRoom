@@ -8,28 +8,30 @@ class EscapePuzzle(ABC):
         self.__solved = False
         self.__attempts = 0 
 
-    def get_status():
+    def get_status(self):
         return self.__solved
     
-    def get_attempts():
+    def get_attempts(self):
         return self.__attempts
     
-    def is_correct(user_answer): 
+    def is_correct(self, user_answer): 
         if user_answer == self.__answer:
             return True
         else:
             return False
 
-    def mark_solved():
+    def mark_solved(self):
         self.__solved = True
+        return
+        
 
-    def record_attempt():
+    def record_attempt(self):
         if self.attempts < 3:
             self.attempts +=  1
         else:
             pass
         
-    def is_locked_out():
+    def is_locked_out(self):
         if self.__solved == False and \
         self.__attempts == 3:
             return True
