@@ -11,7 +11,7 @@ final_vault = CodeVault("Final Security Lock", 5152)
 escape_puzzles =  [cipher_terminal, logic_console, final_vault]
 
 #step 9
-def run_puzzle(self): #call functions that all 3 puzzles have
+def run_puzzle(): #call functions that all 3 puzzles have
     for puzzle in escape_puzzles:
         puzzle.display_puzzle()
         user_answer = input("Enter an answer.\n")
@@ -24,7 +24,7 @@ def run_puzzle(self): #call functions that all 3 puzzles have
                 print("Puzzle Solved!\n")
             else:
                 print("Wrong Answer\n")
-                print(f"{1 + puzzle.get_attempts()} failed attempts. {3 - puzzle.get_attempts()} attempts left\n")
+                print(f"{puzzle.record_attempt()} failed attempts. {3 - puzzle.record_attempt()} attempts left\n")
 
     return status
 
@@ -64,7 +64,7 @@ def solve_current_puzzle():
     if current_puzzle.is_locked_out():
         print("No further attempts allowed.")
         return
-
+    
     is_correct = run_puzzle(current_puzzle)
     if is_correct == True:
         next_puzzle = get_current_puzzle()

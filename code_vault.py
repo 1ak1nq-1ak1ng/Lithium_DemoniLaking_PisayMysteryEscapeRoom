@@ -12,7 +12,7 @@ class CodeVault(EscapePuzzle):
         if self.get_status() == False:
             user_answer = user_answer.replace(" ", "").upper()
             if user_answer is self.is_correct(user_answer):
-                self.mark_solved() = True
+                self.mark_solved() == True
                 return True
             else:
                 attempt += 1
