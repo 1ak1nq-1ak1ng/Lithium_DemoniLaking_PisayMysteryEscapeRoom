@@ -25,7 +25,7 @@ def run_puzzle(): #call functions that all 3 puzzles have
             else:
                 print("Wrong Answer\n")
                     puzzle.record_attempt()
-                print(f"{puzzle.record_attempt()} failed attempts. {3 - puzzle.record_attempt()} attempts left\n")
+                print(f"{puzzle.get_attempt()} failed attempts. {3 - puzzle.get_attempt()} attempts left\n")
 
     return status
 
