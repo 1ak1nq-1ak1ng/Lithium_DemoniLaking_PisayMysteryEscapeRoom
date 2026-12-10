@@ -15,11 +15,8 @@ class EscapePuzzle(ABC):
         return self.__attempts
     
     def is_correct(self, user_answer): 
-        if user_answer == self.__answer:
-            return True
-        else:
-            return False
-
+        return user_answer == self.__answer
+    
     def mark_solved(self):
         self.__solved = True
         return
