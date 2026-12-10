@@ -66,7 +66,7 @@ def solve_current_puzzle():
         print("No further attempts allowed.")
         return
     
-    is_correct = run_puzzle(current_puzzle)
+    is_correct = run_puzzle()
     if is_correct == True:
         next_puzzle = get_current_puzzle()
 
