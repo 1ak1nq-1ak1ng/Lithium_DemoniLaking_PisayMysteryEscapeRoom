@@ -74,3 +74,7 @@ def solve_current_puzzle():
         print("Next puzzle is available!\n")
     else:
         print("All puzzles finished!\n")
+        print("====================================\nESCAPE SUCCESSFUL!\nYou have unlocked the laboratory!\n====================================\n")
+
+    
+         

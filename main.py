@@ -2,6 +2,7 @@ from game_system import view_progress
 from game_system import solve_current_puzzle
 from game_system import view_attempts
 
+
 def main():
     menu = 0
     while menu < 4:
@@ -19,5 +20,5 @@ def main():
                 view_attempts()
             else:
                 print("Invalid Choice.")
-                
+
 main()
