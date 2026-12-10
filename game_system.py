@@ -14,15 +14,14 @@ escape_puzzles =  [cipher_terminal, logic_console, final_vault]
 def run_puzzle(): #call functions that all 3 puzzles have
     for puzzle in escape_puzzles:
         puzzle.display_puzzle()
-        user_answer = input("Enter an answer.\n")
+        user_answer = input("Enter an answer:\n")
         status = puzzle.check_answer(user_answer)
 
         if puzzle.get_attempts() == 3:
                 print("Third attempt reached. No further attempts allowed.\n")
-        else: 
-            if status == True:
+        elif status == True:
                 print("Puzzle Solved!\n")
-            else:
+        else:
                 print("Wrong Answer\n")
                 puzzle.record_attempt()
                 print(f"{puzzle.get_attempts()} failed attempts. {3 - puzzle.get_attempts()} attempts left\n")
@@ -41,11 +40,11 @@ def get_current_puzzle():
 def view_progress():
     print("===== PUZZLE PROGRESS =====")
     for puzzle in escape_puzzles:
-        if puzzle.mark_solved == True:
+        if puzzle.get_status():
             print(f"{puzzle.puzzle_name} - SOLVED")
-        elif 0 > puzzle.get_attempts() < 3:
+        elif 0 < puzzle.get_attempts() < 3:
             print(f"{puzzle.puzzle_name} - AVAILABLE")
-        elif puzzle.is_locked_out == True:
+        elif puzzle.is_locked_out():
             print(f"{puzzle.puzzle_name} - SECURITY LOCKED")
         else:
             print(f"{puzzle.puzzle_name} - LOCKED")

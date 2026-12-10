@@ -16,11 +16,12 @@ class LogicPuzzle(EscapePuzzle):
         if self.get_status() == False:
             try: 
                 user_answer = int(user_answer)
-                if user_answer is self.is_correct(user_answer):
+                if self.is_correct(user_answer):
                     self.mark_solved()
+                    return True
                 else:
-                    attempt += 1
+                    self.record_attempt()
+                    return False
                 
             except ValueError:
-                attempt += 1
-        return
+                self.record_attempt()
