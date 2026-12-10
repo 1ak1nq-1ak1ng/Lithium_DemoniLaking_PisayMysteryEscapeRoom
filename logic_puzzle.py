@@ -23,3 +23,4 @@ class LogicPuzzle(EscapePuzzle):
                 
             except ValueError:
                 attempt += 1
+        return

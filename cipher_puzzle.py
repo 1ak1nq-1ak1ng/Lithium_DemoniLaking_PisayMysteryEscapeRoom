@@ -22,4 +22,5 @@ class CipherPuzzle(EscapePuzzle):
 
         else:
             print("Puzzle already solved. No further attempts allowed.") 
+        return
         

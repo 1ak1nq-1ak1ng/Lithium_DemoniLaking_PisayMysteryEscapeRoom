@@ -19,3 +19,4 @@ class CodeVault(EscapePuzzle):
                 return False
         else:
             print("Puzzle already solved. No further attempts allowed.") 
+        return
