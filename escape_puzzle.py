@@ -26,8 +26,8 @@ class EscapePuzzle(ABC):
         
 
     def record_attempt(self):
-        if self.attempts < 3:
-            self.attempts +=  1
+        if self.__attempts < 3:
+            self.__attempts +=  1
         else:
             pass
         
