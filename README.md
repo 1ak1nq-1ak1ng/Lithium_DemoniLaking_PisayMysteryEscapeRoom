@@ -25,7 +25,7 @@ Basic Menu Reminders:
 ------Contributions--------
 
 Ayrton Laking
-  - 
+  - created escape_puzzle, initialised most needed methods in this program, created cipher_puzzle and logic_puzzle, debugged a bit, then did the rollback and file recovery, and did the readme
 
 Lordwyn Demoni 
  - 
