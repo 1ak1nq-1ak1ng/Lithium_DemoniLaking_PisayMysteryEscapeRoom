@@ -20,3 +20,12 @@ Basic Menu Reminders:
 
 4. Final Security Lock
  - Solve and input the final security lock
+
+
+------Contributions--------
+
+Ayrton Laking
+  - 
+
+Lordwyn Demoni 
+ - 
